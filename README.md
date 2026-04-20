@@ -20,7 +20,7 @@ Analista de Datos con un perfil híbrido: combino la mentalidad analítica del D
 ### 📫 Hablemos
 - 📍 Córdoba, Argentina
 - 📧 dymadarnas@gmail.com
-- 💼 [LinkedIn](https://www.linkedin.com/in/dahyana-madarnas/)
+- 💼 [LinkedIn](https://www.linkedin.com/in/dahyana-yazm%C3%ADn-madarnas-807766283/)
 
 ---
 "Vender es entender a las personas; analizar es entender los procesos que las mueven."
